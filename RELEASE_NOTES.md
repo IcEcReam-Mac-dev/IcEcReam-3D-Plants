@@ -17,7 +17,7 @@ A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focus
 ## Compatibility & Installation
 
 - **Game versions**: all Minecraft Java Edition versions (`pack_format: 34`, `supported_formats: 34–99`; verified on 1.21.1). Older versions show a "resource pack is newer" warning but can force-enable it, ignoring models for blocks that do not exist in that version.
-- **Installation**: place `KleeLau-3D-Plants.zip` as-is in your game directory's `resourcepacks` folder and enable it in **Options → Resource Packs**. No extraction needed.
+- **Installation**: place `IcEcReam-3D-Plants.zip` as-is in your game directory's `resourcepacks` folder and enable it in **Options → Resource Packs**. No extraction needed.
 
 ## Verification & License
 
