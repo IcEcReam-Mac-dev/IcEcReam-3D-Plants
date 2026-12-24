@@ -18,9 +18,9 @@ A **3D flowers & grass resource pack for Minecraft Java Edition** that replaces 
 ## Performance (Low-End Friendly)
 
 - **Zero extra rendering cost**: only replaces vanilla block/item models — no new blocks, entities, particles, or post-processing, and no additional render passes.
-- **Vanilla cutout rendering**: no `render_type` override; uses the vanilla plant cutout pipeline. 24 models explicitly disable ambient occlusion (`ambientocclusion: false`) to reduce computation further.
-- **Restrained geometry**: 82 models average ~18 cuboid elements / 60 faces, peaking at 58 elements — no high-poly sculpting or layered transparency.
-- **Small footprint**: 142 files, ~148 KB total. Fast to load, minimal VRAM usage, and no PBR normal/specular/parallax maps to slow down high-resolution texture setups.
+- **Vanilla cutout rendering**: no `render_type` override; uses the vanilla plant cutout pipeline. 29 models explicitly disable ambient occlusion (`ambientocclusion: false`) to reduce computation further.
+- **Restrained geometry**: 94 3D models average ~18 cuboid elements / 59 faces, peaking at 58 elements — no high-poly sculpting or layered transparency.
+- **Small footprint**: 204 files, ~175 KB total. Fast to load, minimal VRAM usage, and no PBR normal/specular/parallax maps to slow down high-resolution texture setups.
 - **Target hardware**: integrated-Graphics laptops, low-end desktops, and setups with no shaders or entry-level shaders.
 
 ## ITRP Shader Compatibility
@@ -43,10 +43,10 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 ## Features
 
 - **3D flowers**: Dandelion, Poppy, Orchid, Allium, Azure Bluet, four Tulip variants, Oxeye Daisy, Cornflower, Lily of the Valley, Wither Rose, Torchflower, Pitcher Plant, plus two-block-tall Sunflower, Lilac, Rose Bush, and Peony, along with their potted variants.
-- **3D held items**: Dandelion, Poppy, Orchid, Allium, Azure Bluet, the four Tulip variants (Red, Orange, White, Pink), Oxeye Daisy, Cornflower, Lily of the Valley, and Torchflower — 13 flowers in total — render as 3D models when held, in the hotbar, and in item frames.
+- **3D held items**: 25 flowers and plants — Dandelion, Poppy, Orchid, Allium, Azure Bluet, the four Tulip variants (Red, Orange, White, Pink), Oxeye Daisy, Cornflower, Lily of the Valley, Torchflower, Wither Rose, Dead Bush, Cactus Flower, Short Grass, Tall Grass, Short Dry Grass, Tall Dry Grass, Sunflower, Lilac, Rose Bush, Peony, and Pitcher Plant — render as 3D models in hand, as dropped items, in item frames, and on the head. **Inventory and hotbar icons stay vanilla 2D sprites** for easy recognition (switched by display context on Minecraft 1.21.4+; see Known Notes).
 - **3D grass**: Short Grass, Tall Grass, Dead Grass, and Dead Bush, with multiple random shape variants so large areas do not look repetitive.
 - **Pure resource pack**: only the `minecraft` namespace; no OptiFine, Continuity, EMF/ETF, or Mod dependency. Layers cleanly on top of a base texture pack.
-- **Lightweight**: 142 files, ~148 KB.
+- **Lightweight**: 204 files, ~175 KB.
 
 ## Installation
 
@@ -63,7 +63,9 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 | Type | Count |
 |---|---|
 | 3D block models | 69 |
-| Item models (3D held flowers) | 13 |
+| Item models (3D held flowers) | 25 |
+| Inventory icon models (vanilla 2D style) | 25 |
+| Item model definitions (display-context switch) | 25 |
 | Blockstates | 10 |
 | Textures | 48 |
 | Metadata & icon | 2 (including `pack.png`) |
@@ -74,6 +76,7 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 - Random rotations and shape variants in blockstates use vanilla `weight`, with no extra prerequisites.
 - This is a flower-only supplement and contains no normal/specular maps, so it does not interfere with PBR texture workflows.
 - ITRP is still in early development; behavior may vary by device and mod setup. This pack only provides model and texture compatibility and does not include the shader itself.
+- Held item icons switch by display context: on Minecraft 1.21.4+, item model definitions (`assets/minecraft/items/`) show the vanilla 2D icon in the inventory, hotbar, and containers while hand, dropped item, item frame, and head use the 3D model; 1.21–1.21.3 lack this mechanism, so the inventory still shows the 3D model there.
 
 ## License
 
