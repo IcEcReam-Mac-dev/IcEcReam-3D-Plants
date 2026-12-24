@@ -20,7 +20,7 @@ A **3D flowers & grass resource pack for Minecraft Java Edition** that replaces 
 - **Zero extra rendering cost**: only replaces vanilla block/item models — no new blocks, entities, particles, or post-processing, and no additional render passes.
 - **Vanilla cutout rendering**: no `render_type` override; uses the vanilla plant cutout pipeline. 29 models explicitly disable ambient occlusion (`ambientocclusion: false`) to reduce computation further.
 - **Restrained geometry**: 94 3D models average ~18 cuboid elements / 59 faces, peaking at 58 elements — no high-poly sculpting or layered transparency.
-- **Small footprint**: 204 files, ~177 KB total. Fast to load, minimal VRAM usage, and no PBR normal/specular/parallax maps to slow down high-resolution texture setups.
+- **Small footprint**: 204 files, ~178 KB total. Fast to load, minimal VRAM usage, and no PBR normal/specular/parallax maps to slow down high-resolution texture setups.
 - **Target hardware**: integrated-Graphics laptops, low-end desktops, and setups with no shaders or entry-level shaders.
 
 ## ITRP Shader Compatibility
@@ -46,7 +46,7 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 - **3D held items (1.21.4+ only)**: 25 flowers and plants — Dandelion, Poppy, Orchid, Allium, Azure Bluet, the four Tulip variants (Red, Orange, White, Pink), Oxeye Daisy, Cornflower, Lily of the Valley, Torchflower, Wither Rose, Dead Bush, Cactus Flower, Short Grass, Tall Grass, Short Dry Grass, Tall Dry Grass, Sunflower, Lilac, Rose Bush, Peony, and Pitcher Plant — render as 3D models in hand, as dropped items, in item frames, and on the head on Minecraft 1.21.4 and newer. **Inventory, hotbar, and container icons are always vanilla 2D sprites.** Versions 1.21–1.21.3 have no display-context model switching, so this overlay is not loaded at all there: icons and held items both stay vanilla 2D and inventory icons never turn 3D (see Known Notes).
 - **3D grass**: Short Grass, Tall Grass, Dead Grass, and Dead Bush, with multiple random shape variants so large areas do not look repetitive.
 - **Pure resource pack**: only the `minecraft` namespace; no OptiFine, Continuity, EMF/ETF, or Mod dependency. Layers cleanly on top of a base texture pack.
-- **Lightweight**: 204 files, ~177 KB.
+- **Lightweight**: 204 files, ~178 KB.
 
 ## Installation
 
