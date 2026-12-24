@@ -1,89 +1,89 @@
 # 3D Plants
 
-适用于 **Minecraft Java 版各版本** 的 3D 花草资源包，把原版平面的花、草、枯灌木、瓶子草等替换成立体模型，让花草在世界中更有层次感。
+A **3D flowers & grass resource pack for Minecraft Java Edition** that replaces vanilla flat cross-shaped flowers and grass with lightweight 3D models, adding depth without costing performance.
 
-**轻量不吃性能、低配可用，并适配 ITRP（iterationRP）光影**：纯模型与贴图替换，不新增方块或实体、不依赖 Mod、不含法线/高光/视差等高开销贴图，集显与低配设备也能流畅使用；搭配 Iris/Oculus 1.7+ 运行的 ITRP 光影时，3D 花草能正常参与光影与阴影，也不会与 ITRP 常用的 PBR 材质包冲突。
+**Lightweight, low-end friendly, and compatible with ITRP shaders**: pure model and texture replacement — no new blocks or entities, no Mod dependency, no normal/specular/parallax maps. It runs smoothly on integrated graphics and low-end machines, and works with ITRP (iterationRP) shaders via Iris/Oculus 1.7+ so 3D flowers cast natural shadows without conflicting with PBR resource packs.
 
-**主打花草，适合作为主体包的补充**：可搭配「零雾构想」「江原绘景」等已重绘大量原版植物的 PBR 主体包使用，只补 3D 花草，不覆盖主体包对甘蔗、南瓜等方块的材质设计。
+**Focused on flowers, designed to complement a base pack**: made to layer over full PBR resource packs such as **Lingwu Concept (零雾构想)** or **Jiangyuan Scenery (江原绘景)** — it adds 3D flowers only and does not overwrite their designs for sugar cane, pumpkins, and other blocks.
 
-## 适用版本
+## Compatibility
 
-| 项目 | 说明 |
+| Item | Details |
 |---|---|
-| 游戏版本 | Minecraft Java 版各版本（1.21.1 为基准验证版本，低于或高于此版本均可用） |
-| 资源包格式 | `pack_format: 34`，`supported_formats: 34–99`；低版本加载时会提示「资源包版本较新」，仍可强制启用，游戏会自动忽略不存在的方块模型 |
-| 加载器 | 原版客户端、NeoForge、Fabric、Iris/Oculus 均可使用（本包不依赖任何 Mod） |
-| 前置 | 无 |
+| Game version | All Minecraft Java Edition versions (verified on 1.21.1; works on older and newer versions) |
+| Pack format | `pack_format: 34`, `supported_formats: 34–99`. Older versions show a "resource pack is newer" warning but can still force-enable it; the game simply ignores models for blocks that do not exist in that version |
+| Loader | Vanilla client, NeoForge, Fabric, Iris/Oculus (no Mod required) |
+| Prerequisites | None |
 
-## 性能表现（低配友好）
+## Performance (Low-End Friendly)
 
-- **零额外渲染开销**：仅替换原版方块/物品模型，不新增方块、实体、粒子或后处理，不引入任何渲染 pass。
-- **纯原版 cutout 渲染**：未使用 `render_type` 覆盖，沿用原版植物裁剪渲染；24 个模型显式关闭环境光遮蔽（`ambientocclusion: false`），进一步减少计算量。
-- **模型克制**：73 个模型平均约 19 个立方体元素、61 个面，单个最多 58 个元素，无高精度雕刻或多层透明叠加。
-- **体积轻**：整包 133 个文件、约 138 KB，加载快、显存占用低；无 PBR 法线/高光/视差贴图，不会因为高分辨率材质显著拖慢帧率。
-- **适用设备**：集显笔记本、低配台式机、无光影或入门光影环境均可直接下载使用。
+- **Zero extra rendering cost**: only replaces vanilla block/item models — no new blocks, entities, particles, or post-processing, and no additional render passes.
+- **Vanilla cutout rendering**: no `render_type` override; uses the vanilla plant cutout pipeline. 24 models explicitly disable ambient occlusion (`ambientocclusion: false`) to reduce computation further.
+- **Restrained geometry**: 73 models average ~19 cuboid elements / 61 faces, peaking at 58 elements — no high-poly sculpting or layered transparency.
+- **Small footprint**: 133 files, ~138 KB total. Fast to load, minimal VRAM usage, and no PBR normal/specular/parallax maps to slow down high-resolution texture setups.
+- **Target hardware**: integrated-Graphics laptops, low-end desktops, and setups with no shaders or entry-level shaders.
 
-## ITRP 光影适配
+## ITRP Shader Compatibility
 
-- ITRP（iterationRP）需通过 **Iris/Oculus 1.7+** 加载（不兼容 OptiFine）；本资源包作为纯资源包与其搭配无冲突。
-- 全部文件仅使用 `minecraft` 命名空间，沿用原版方块状态与模型结构，在 Iris/Oculus 光影管线下可被正常识别；立体花草比原版平面十字草能投出更自然的阴影，配合 ITRP 的实时漫反射与镜面反射更立体。
-- 不含法线、高光、视差等 PBR 通道，不会破坏 ITRP 推荐的 LabPBR/FPBR 材质工作流；作为花草补充包叠加在 PBR 主体包之上，既能保留 3D 花草，又不影响光影的材质效果。
-- 若同时启用其他材质包，把本包放在希望覆盖它的材质包**上方**（右侧已启用列表中越靠上优先级越高），以免花草模型被覆盖。
+- ITRP (iterationRP) requires **Iris/Oculus 1.7+** (it is not compatible with OptiFine); this resource pack has no conflict with it.
+- All files use only the `minecraft` namespace and follow vanilla blockstate/model structures, so they are picked up cleanly under the Iris/Oculus shader pipeline. 3D flowers cast more natural shadows than flat cross sprites and look better with ITRP's real-time diffuse and specular lighting.
+- No normal, specular, or parallax maps are included, so the LabPBR/FPBR workflow of a base pack is preserved; this pack layers on top as a flower-only supplement.
+- If you use other resource packs, place this pack **above** the pack you want it to override (higher in the right-hand enabled list = higher priority).
 
-## 搭配主体包使用（零雾构想 / 江原绘景）
+## Using with a Base Pack (Lingwu Concept / Jiangyuan Scenery)
 
-本包定位是「**只做 3D 花草**」的补充包，专门用来搭配已有完整材质体系的主体包：
+This pack is deliberately a **3D flower supplement** for use alongside a complete texture pack:
 
-- **零雾构想**（原版风格 LabPBR 材质）与**江原绘景**（FPBR 材质）等主体包，已经对原版大量植物与方块进行了重绘，例如甘蔗、南瓜等，并配套法线、视差与 PBR 通道。若再叠加覆盖全植物的 3D 模型包，容易把主体包对这些植物的设计覆盖掉。
-- 本包只替换**花朵、草类、枯灌木与瓶子草**的模型及对应花草贴图，不涉及甘蔗、南瓜、农作物、地形或建筑方块，也不包含对 `dirt` / `podzol_top` / `flower_pot` / `light_gray_terracotta` 等原版纹理的全局覆盖——主体包对其余所有方块的材质、法线与视差效果都会完整保留。
-- 主体包负责整体材质与 PBR 通道，本包负责把仍为平面十字的花草立体化；本包不含 PBR 通道，因此不会与主体包的 LabPBR/FPBR 工作流冲突。搭配 ITRP、Sundial Lite 等支持 PBR/视差的光影（需 Iris/Oculus 1.7+）时，3D 花草可正常参与光影与阴影；不开启光影或低配环境下同样可用。
-- **加载顺序**：在「选项 → 资源包」右侧已启用列表中，把**本包放在主体包上方**（越靠上优先级越高），这样本包的花草模型与贴图生效，主体包对其余方块的效果不受影响；若放在主体包下方，花草模型会被主体包覆盖而失效。
-- 若主体包或其拓展已自带 3D 花草模块，与本包内容重叠，二选一启用即可。
+- **Lingwu Concept (零雾构想, LabPBR)** and **Jiangyuan Scenery (江原绘景, FPBR)** already redraw a large number of vanilla plants and blocks — sugar cane, pumpkins, and more — with normal, parallax, and PBR maps. Stacking a full-plant 3D pack on top can overwrite those designs.
+- This pack only replaces the models and matching textures of **flowers, grass, dead bushes, and pitcher plants**. It does not touch sugar cane, pumpkins, crops, terrain, or building blocks, and does not include global overrides of `dirt` / `podzol_top` / `flower_pot` / `light_gray_terracotta`. Every other material, normal map, and parallax map from the base pack stays intact.
+- The base pack handles overall materials and PBR channels; this pack turns the remaining flat cross flowers into 3D models. Because it has no PBR channels, it does not conflict with LabPBR/FPBR workflows. Works with PBR/parallax shaders such as ITRP and Sundial Lite (Iris/Oculus 1.7+), and works equally well without shaders or on low-end hardware.
+- **Load order**: in **Options → Resource Packs**, place **this pack above the base pack** in the right-hand enabled list (higher = higher priority). Then this pack's flower models and textures take effect while all other blocks keep the base pack's materials. Placing it below the base pack will let the base pack overwrite the flower models.
+- If the base pack or one of its add-ons already includes 3D flowers, enable only one of the two to avoid overlap.
 
-## 主要特性
+## Features
 
-- **3D 花朵**：蒲公英、虞美人、兰花、绒球葱、蓝花美耳草、四种郁金香、滨菊、矢车菊、铃兰、凋灵玫瑰、火把花、仙人掌花、瓶子草等，包含单高花与向日葵、丁香、玫瑰丛、牡丹等双高花，以及对应的盆栽变体。
-- **3D 植物**：短草、高草、枯草、枯灌木、瓶子草，附带多种随机形态变体，铺开后不会显得重复。
-- **纯资源包**：只使用 `minecraft` 命名空间，不依赖 OptiFine、Continuity、EMF/ETF 或任何 Mod，可作为花草补充包叠加在主体材质包之上。
-- **轻量**：共 133 个文件，约 138 KB。
+- **3D flowers**: Dandelion, Poppy, Orchid, Allium, Azure Bluet, four Tulip variants, Oxeye Daisy, Cornflower, Lily of the Valley, Wither Rose, Torchflower, Pitcher Plant, plus two-block-tall Sunflower, Lilac, Rose Bush, and Peony, along with their potted variants.
+- **3D grass**: Short Grass, Tall Grass, Dead Grass, and Dead Bush, with multiple random shape variants so large areas do not look repetitive.
+- **Pure resource pack**: only the `minecraft` namespace; no OptiFine, Continuity, EMF/ETF, or Mod dependency. Layers cleanly on top of a base texture pack.
+- **Lightweight**: 133 files, ~138 KB.
 
-## 安装方法
+## Installation
 
-1. 下载资源包 zip（请勿解压）。
-2. 打开游戏目录，将 zip 放入 `resourcepacks` 文件夹：
-   - 官方启动器：`~/Library/Application Support/minecraft/resourcepacks`（macOS）或 `%appdata%\.minecraft\resourcepacks`（Windows）
-   - HMCL / PCL2：启动器设置中的「游戏目录」下 `resourcepacks`
-3. 进入游戏 →「选项」→「资源包」，把本包移到右侧启用。
-4. 搭配「零雾构想」「江原绘景」等主体包时，在「选项 → 资源包」右侧已启用列表中把**本包移到主体包上方**，让花草 3D 模型优先生效，其余方块继续沿用主体包材质。
-5. 使用 ITRP 光影时，另装 Iris/Oculus 1.7+，将 ITRP 放入 `shaderpacks` 并在「选项 → 视频设置 → 光影」中启用；本包保持位于主体包上方。
+1. Download the resource pack zip (do **not** unzip it).
+2. Copy the zip into your game directory's `resourcepacks` folder:
+   - Official launcher: `~/Library/Application Support/minecraft/resourcepacks` (macOS) or `%appdata%\.minecraft\resourcepacks` (Windows)
+   - HMCL / PCL2: `resourcepacks` inside the game directory configured in the launcher settings
+3. In game, go to **Options → Resource Packs** and move this pack to the enabled (right-hand) list.
+4. When using a base pack such as **Lingwu Concept (零雾构想)** or **Jiangyuan Scenery (江原绘景)**, move **this pack above the base pack** in the right-hand list so the 3D flower models take priority while all other blocks keep the base pack's materials.
+5. For ITRP shaders, also install Iris/Oculus 1.7+, put ITRP in `shaderpacks`, and enable it under **Options → Video Settings → Shader Packs**; keep this pack above the base pack.
 
-## 内容构成
+## Pack Contents
 
-| 类型 | 数量 |
+| Type | Count |
 |---|---|
-| 3D 方块模型 | 69 |
-| 物品模型（3D 郁金香手持） | 4 |
-| 方块状态 | 10 |
-| 纹理 | 48 |
-| 元数据与图标 | 2（含 `pack.png`） |
+| 3D block models | 69 |
+| Item models (3D held tulips) | 4 |
+| Blockstates | 10 |
+| Textures | 48 |
+| Metadata & icon | 2 (including `pack.png`) |
 
-## 已知事项
+## Known Notes
 
-- 模型文件由 Blockbench 生成，部分带有 `format_version: 1.21.6` 元数据字段，该字段仅作制作工具记录，不影响加载。
-- 方块状态中的随机旋转与形态变体使用原版支持的 `weight` 字段，无需额外前置。
-- 本包为纯花草补充包，未包含法线/高光贴图，因此不会与其他材质包的 PBR 贴图冲突。
-- ITRP 为早期开发阶段的光影，不同设备与模组组合下表现可能有差异；本包仅做模型与贴图层面的适配，不含光影本体。
+- Models were created with Blockbench; some carry a `format_version: 1.21.6` metadata field, which is a tool record only and does not affect loading.
+- Random rotations and shape variants in blockstates use vanilla `weight`, with no extra prerequisites.
+- This is a flower-only supplement and contains no normal/specular maps, so it does not interfere with PBR texture workflows.
+- ITRP is still in early development; behavior may vary by device and mod setup. This pack only provides model and texture compatibility and does not include the shader itself.
 
-## 许可
+## License
 
-本项目采用 **知识共享 署名-非商业性使用 4.0 国际（CC BY-NC 4.0）** 许可，详见 [LICENSE.md](LICENSE.md) 与[官方许可全文（简体中文）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)。
+This project is licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** — see [LICENSE.md](LICENSE.md) and the [official license deed](https://creativecommons.org/licenses/by-nc/4.0/deed.en).
 
-- **可以**：在非商业前提下自由使用、分享、修改本资源包，包括用于整合包与服务器。
-- **不可以**：将本资源包或其衍生内容用于商业用途（如付费售卖、付费分发、广告变现等）。
-- **必须**：转载或改编时保留本许可声明与第三方版权说明。
+- **Allowed**: use, share, and modify the pack non-commercially, including in modpacks and on servers.
+- **Not allowed**: commercial use, paid distribution, or monetization of this pack or its derivatives.
+- **Required**: keep this license notice and the third-party copyright notice when redistributing or adapting.
 
-### 第三方版权说明
+### Third-Party Copyright
 
-- 图标与所引用的原版纹理版权归 **Mojang Studios** 所有，本资源包不含 Mojang 原版资源的再授权。
+- The icon (vanilla poppy) and referenced vanilla textures are copyright **Mojang Studios**; this pack does not relicense any Mojang assets.
 
-本资源包按「原样」提供，不附带任何明示或默示担保。
+Provided "as is", without warranty of any kind.

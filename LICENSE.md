@@ -1,32 +1,32 @@
-# 许可协议
+# License
 
 SPDX-License-Identifier: CC-BY-NC-4.0
 
-**3D Plants** 采用 **知识共享 署名-非商业性使用 4.0 国际（Creative Commons Attribution-NonCommercial 4.0 International，CC BY-NC 4.0）** 许可。
+**3D Plants** is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)**.
 
-完整法律条款以官方文本为准：
-- 简体中文说明：https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans
-- 英文法律全文：https://creativecommons.org/licenses/by-nc/4.0/legalcode
+The official text is authoritative:
+- Plain-language deed: https://creativecommons.org/licenses/by-nc/4.0/deed.en
+- Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
 
-## 权利与义务摘要
+## Summary of Rights and Obligations
 
-**允许：**
-- 分享：复制、传播本资源包（含整合包收录、服务器分发）。
-- 改编：修改模型、纹理并制作衍生作品。
-- 以上均可在非商业前提下自由进行。
+**Allowed:**
+- Share: copy and distribute this resource pack (including inclusion in modpacks and server distribution).
+- Adapt: modify models and textures and create derivative works.
+- Both are permitted for non-commercial purposes.
 
-**限制：**
-- **非商业性使用**：不得将本资源包或其衍生作品用于商业目的，包括但不限于付费售卖、付费分发、收费整合包、广告或赞助变现。
-- **署名**：使用、分享或改编时必须注明来源，附上许可链接，并说明是否作了修改。
+**Restrictions:**
+- **Non-commercial use only**: you may not use this pack or derivative works for commercial purposes, including paid sales, paid distribution, paid modpacks, advertising, or sponsorship monetization.
+- **Attribution**: when using, sharing, or adapting, credit the source, include a link to the license, and indicate whether changes were made.
 
-**其他：**
-- 本许可不授予商标权、专利权等其他权利。
-- 本资源包按「原样」提供，不附带任何明示或默示担保。
+**Other:**
+- This license does not grant trademark or patent rights.
+- This resource pack is provided "as is", without warranties of any kind.
 
-## 第三方版权说明
+## Third-Party Copyright
 
-- 图标（Minecraft 原版虞美人）及本包引用的原版纹理版权归 **Mojang Studios** 所有，不受本许可再授权，须遵守 Mojang 的相关使用条款。
+- The icon (vanilla Minecraft poppy) and referenced vanilla textures are copyright **Mojang Studios** and are not relicensed by this license; Mojang's applicable usage terms apply.
 
 ---
 
-*本文件为便于阅读的中文说明；发生争议时以 CC BY-NC 4.0 官方英文法律全文为准。*
+*This file is a plain-language summary; in case of dispute, the official CC BY-NC 4.0 English legal code prevails.*
