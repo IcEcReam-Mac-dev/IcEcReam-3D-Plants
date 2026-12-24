@@ -25,7 +25,6 @@ SPDX-License-Identifier: CC-BY-NC-4.0
 
 ## 第三方版权说明
 
-- 部分方块模型由 Blockbench 制作并提取自原整合材质包；分发或改编时应保留许可声明与第三方版权说明。
 - 图标（Minecraft 原版虞美人）及本包引用的原版纹理版权归 **Mojang Studios** 所有，不受本许可再授权，须遵守 Mojang 的相关使用条款。
 
 ---
