@@ -43,7 +43,7 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 ## Features
 
 - **3D flowers**: Dandelion, Poppy, Orchid, Allium, Azure Bluet, four Tulip variants, Oxeye Daisy, Cornflower, Lily of the Valley, Wither Rose, Torchflower, Pitcher Plant, plus two-block-tall Sunflower, Lilac, Rose Bush, and Peony, along with their potted variants.
-- **3D held items (1.21.4+ only)**: 25 flowers and plants — Dandelion, Poppy, Orchid, Allium, Azure Bluet, the four Tulip variants (Red, Orange, White, Pink), Oxeye Daisy, Cornflower, Lily of the Valley, Torchflower, Wither Rose, Dead Bush, Cactus Flower, Short Grass, Tall Grass, Short Dry Grass, Tall Dry Grass, Sunflower, Lilac, Rose Bush, Peony, and Pitcher Plant — render as 3D models in hand, as dropped items, in item frames, and on the head on Minecraft 1.21.4 and newer. **Inventory, hotbar, and container icons are always vanilla 2D sprites.** Versions 1.21–1.21.3 have no display-context model switching, so this overlay is not loaded at all there: icons and held items both stay vanilla 2D and inventory icons never turn 3D (see Known Notes).
+- **3D held items**: 25 flowers and plants — Dandelion, Poppy, Orchid, Allium, Azure Bluet, the four Tulip variants (Red, Orange, White, Pink), Oxeye Daisy, Cornflower, Lily of the Valley, Torchflower, Wither Rose, Dead Bush, Cactus Flower, Short Grass, Tall Grass, Short Dry Grass, Tall Dry Grass, Sunflower, Lilac, Rose Bush, Peony, and Pitcher Plant — render as 3D models in hand, as dropped items, in item frames, and on the head on every supported version. On Minecraft 1.21.4+ **inventory, hotbar, and container icons stay vanilla 2D sprites**; on 1.21–1.21.3 there is no display-context model switching, so the inventory and hotbar show the 3D model itself (its `gui` display transform is tuned to a front-on view, scaled and centred to fill the slot like an icon — still 3D geometry, so not identical to the vanilla sprite; see Known Notes).
 - **3D grass**: Short Grass, Tall Grass, Dead Grass, and Dead Bush, with multiple random shape variants so large areas do not look repetitive.
 - **Pure resource pack**: only the `minecraft` namespace; no OptiFine, Continuity, EMF/ETF, or Mod dependency. Layers cleanly on top of a base texture pack.
 - **Lightweight**: 204 files, ~178 KB.
@@ -63,9 +63,10 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 | Type | Count |
 |---|---|
 | 3D block models | 69 |
+| 3D held item models (base pack, all versions) | 25 |
 | Blockstates | 10 |
 | Textures | 48 |
-| `overlay_1_21_4` overlay (loaded on 1.21.4+ only): 25 3D held models + 25 inventory 2D icon models + 25 item model definitions | 75 |
+| `overlay_1_21_4` overlay (loaded on 1.21.4+ only): 25 item model definitions + 25 inventory 2D icon models | 50 |
 | Metadata & icon | 2 (including `pack.png`) |
 
 ## Known Notes
@@ -74,7 +75,7 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 - Random rotations and shape variants in blockstates use vanilla `weight`, with no extra prerequisites.
 - This is a flower-only supplement and contains no normal/specular maps, so it does not interfere with PBR texture workflows.
 - ITRP is still in early development; behavior may vary by device and mod setup. This pack only provides model and texture compatibility and does not include the shader itself.
-- **3D held items only work on 1.21.4+**: separating vanilla 2D icons from 3D held models relies on item model definitions (`assets/minecraft/items/`) and the `display_context` selector added in 1.21.4. This pack keeps those 75 files in the `overlay_1_21_4/` overlay, which loads only on pack format 46+ (Minecraft 1.21.4 and newer): inventory, hotbar, and containers keep vanilla 2D icons while hand, dropped item, item frames, and head use the 3D model. On 1.21–1.21.3 the overlay is not loaded, so icons and held items both stay vanilla 2D — inventory icons never turn 3D. World-space 3D flowers work on every version.
+- **3D held items work on all versions; vanilla 2D inventory icons need 1.21.4+**: the 25 3D held models live in the base pack, so hand, dropped item, item frames, and head are 3D on every supported version. Keeping vanilla 2D icons in the inventory relies on item model definitions (`assets/minecraft/items/`) and the `display_context` selector added in 1.21.4; those 50 files (25 item model definitions + 25 2D icon models) sit in the `overlay_1_21_4/` overlay, which loads only on pack format 46+ (Minecraft 1.21.4 and newer), giving vanilla 2D icons in the inventory, hotbar, and containers. On 1.21–1.21.3 the overlay is not loaded, so the inventory and hotbar render the 3D model itself — its `gui` display transform is set to a front-on view (Cactus Flower tilted 40° down), scaled to an 11.5-pixel target and centred, which reads much closer to an icon but is still 3D geometry, not identical to the vanilla sprite. World-space 3D flowers work on every version.
 
 ## License
 
