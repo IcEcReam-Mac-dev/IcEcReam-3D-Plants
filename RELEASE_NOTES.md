@@ -11,7 +11,7 @@ A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focus
 
 ## Performance & Shaders
 
-- **Low-end friendly**: replaces vanilla models and flower textures only, with zero extra render passes and vanilla cutout rendering. 29 models disable ambient occlusion; 94 3D models average ~18 cuboid elements / 59 faces; the entire pack is 204 files, ~177 KB, with no PBR normal/specular/parallax maps.
+- **Low-end friendly**: replaces vanilla models and flower textures only, with zero extra render passes and vanilla cutout rendering. 29 models disable ambient occlusion; 94 3D models average ~18 cuboid elements / 59 faces; the entire pack is 204 files, ~178 KB, with no PBR normal/specular/parallax maps.
 - **ITRP shader compatible**: works with Iris/Oculus 1.7+; 3D flowers participate in shader lighting and shadows. No PBR channels, so it does not conflict with LabPBR/FPBR base packs.
 - **Base pack pairing**: made to layer over full PBR packs such as **Lingwu Concept (零雾构想)** or **Jiangyuan Scenery (江原绘景)**. Place this pack **above** the base pack in **Options → Resource Packs** so the 3D flowers take effect while the base pack's designs for sugar cane, pumpkins, and other blocks remain intact.
 
