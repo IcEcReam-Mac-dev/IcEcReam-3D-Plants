@@ -10,6 +10,7 @@ A **3D flowers & grass resource pack for Minecraft Java Edition** that replaces 
 
 | Item | Details |
 |---|---|
+| Version | v1.1.0 |
 | Game version | All Minecraft Java Edition versions (verified on 1.21.1; works on older and newer versions) |
 | Pack format | Dual-format declaration: `pack_format: 34` with `supported_formats: [34, 64]` (for 1.21–1.21.8) plus `min_format: 34` / `max_format: 104` (for the 1.21.9+ validation, up to 26.x). The `overlay_1_21_4` overlay directory loads only on formats 46–104 (Minecraft 1.21.4+) and is ignored on 1.21–1.21.3. Versions below 1.21 show a "resource pack is newer" warning but can still force-enable it; the game simply ignores models for blocks that do not exist in that version |
 | Loader | Vanilla client, NeoForge, Fabric, Iris/Oculus (no Mod required) |
