@@ -18,7 +18,7 @@ A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focus
 ## Compatibility & Installation
 
 - **Game versions**: Minecraft Java Edition 1.21–26.x (`pack_format: 34` + `supported_formats: [34, 64]` for 1.21–1.21.8; `min_format: 34` + `max_format: 104` for the 1.21.9+ validation; verified on 1.21.1). The `overlay_1_21_4` overlay (`formats: [46, 64]`, `min_format: 46` / `max_format: 104`) loads only on 1.21.4+ and is ignored on 1.21–1.21.3. Versions below 1.21 show a "resource pack is newer" warning but can force-enable it, ignoring models for blocks that do not exist in that version.
-- **Installation**: place `IcEcReam-3D-Plants.zip` as-is in your game directory's `resourcepacks` folder and enable it in **Options → Resource Packs**. No extraction needed.
+- **Installation**: place `IcEcReam-3D-Plants-v1.1.0.zip` as-is in your game directory's `resourcepacks` folder and enable it in **Options → Resource Packs**. No extraction needed.
 
 ## Verification & License
 
