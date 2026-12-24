@@ -1,4 +1,4 @@
-# 3D Plants — Release Notes
+# 3D Plants — Release Notes (v1.1.0)
 
 A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focused strictly on flowers and grass. Designed as a low-end-friendly supplement that layers over PBR base packs and works with ITRP shaders. See [README.md](README.md) and [LICENSE.md](LICENSE.md).
 
