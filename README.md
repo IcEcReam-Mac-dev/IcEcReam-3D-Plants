@@ -11,7 +11,7 @@ A **3D flowers & grass resource pack for Minecraft Java Edition** that replaces 
 | Item | Details |
 |---|---|
 | Game version | All Minecraft Java Edition versions (verified on 1.21.1; works on older and newer versions) |
-| Pack format | Dual-format declaration: `pack_format: 34` with `supported_formats: [34, 64]` (for 1.21–1.21.8) plus `min_format: 34` / `max_format: 104` (for the 1.21.9+ validation, up to 26.x). Versions below 1.21 show a "resource pack is newer" warning but can still force-enable it; the game simply ignores models for blocks that do not exist in that version |
+| Pack format | Dual-format declaration: `pack_format: 34` with `supported_formats: [34, 64]` (for 1.21–1.21.8) plus `min_format: 34` / `max_format: 104` (for the 1.21.9+ validation, up to 26.x). The `overlay_1_21_4` overlay directory loads only on formats 46–104 (Minecraft 1.21.4+) and is ignored on 1.21–1.21.3. Versions below 1.21 show a "resource pack is newer" warning but can still force-enable it; the game simply ignores models for blocks that do not exist in that version |
 | Loader | Vanilla client, NeoForge, Fabric, Iris/Oculus (no Mod required) |
 | Prerequisites | None |
 
@@ -20,7 +20,7 @@ A **3D flowers & grass resource pack for Minecraft Java Edition** that replaces 
 - **Zero extra rendering cost**: only replaces vanilla block/item models — no new blocks, entities, particles, or post-processing, and no additional render passes.
 - **Vanilla cutout rendering**: no `render_type` override; uses the vanilla plant cutout pipeline. 29 models explicitly disable ambient occlusion (`ambientocclusion: false`) to reduce computation further.
 - **Restrained geometry**: 94 3D models average ~18 cuboid elements / 59 faces, peaking at 58 elements — no high-poly sculpting or layered transparency.
-- **Small footprint**: 204 files, ~175 KB total. Fast to load, minimal VRAM usage, and no PBR normal/specular/parallax maps to slow down high-resolution texture setups.
+- **Small footprint**: 204 files, ~177 KB total. Fast to load, minimal VRAM usage, and no PBR normal/specular/parallax maps to slow down high-resolution texture setups.
 - **Target hardware**: integrated-Graphics laptops, low-end desktops, and setups with no shaders or entry-level shaders.
 
 ## ITRP Shader Compatibility
@@ -43,10 +43,10 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 ## Features
 
 - **3D flowers**: Dandelion, Poppy, Orchid, Allium, Azure Bluet, four Tulip variants, Oxeye Daisy, Cornflower, Lily of the Valley, Wither Rose, Torchflower, Pitcher Plant, plus two-block-tall Sunflower, Lilac, Rose Bush, and Peony, along with their potted variants.
-- **3D held items**: 25 flowers and plants — Dandelion, Poppy, Orchid, Allium, Azure Bluet, the four Tulip variants (Red, Orange, White, Pink), Oxeye Daisy, Cornflower, Lily of the Valley, Torchflower, Wither Rose, Dead Bush, Cactus Flower, Short Grass, Tall Grass, Short Dry Grass, Tall Dry Grass, Sunflower, Lilac, Rose Bush, Peony, and Pitcher Plant — render as 3D models in hand, as dropped items, in item frames, and on the head. **Inventory and hotbar icons stay vanilla 2D sprites** for easy recognition (switched by display context on Minecraft 1.21.4+; see Known Notes).
+- **3D held items (1.21.4+ only)**: 25 flowers and plants — Dandelion, Poppy, Orchid, Allium, Azure Bluet, the four Tulip variants (Red, Orange, White, Pink), Oxeye Daisy, Cornflower, Lily of the Valley, Torchflower, Wither Rose, Dead Bush, Cactus Flower, Short Grass, Tall Grass, Short Dry Grass, Tall Dry Grass, Sunflower, Lilac, Rose Bush, Peony, and Pitcher Plant — render as 3D models in hand, as dropped items, in item frames, and on the head on Minecraft 1.21.4 and newer. **Inventory, hotbar, and container icons are always vanilla 2D sprites.** Versions 1.21–1.21.3 have no display-context model switching, so this overlay is not loaded at all there: icons and held items both stay vanilla 2D and inventory icons never turn 3D (see Known Notes).
 - **3D grass**: Short Grass, Tall Grass, Dead Grass, and Dead Bush, with multiple random shape variants so large areas do not look repetitive.
 - **Pure resource pack**: only the `minecraft` namespace; no OptiFine, Continuity, EMF/ETF, or Mod dependency. Layers cleanly on top of a base texture pack.
-- **Lightweight**: 204 files, ~175 KB.
+- **Lightweight**: 204 files, ~177 KB.
 
 ## Installation
 
@@ -63,11 +63,9 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 | Type | Count |
 |---|---|
 | 3D block models | 69 |
-| Item models (3D held flowers) | 25 |
-| Inventory icon models (vanilla 2D style) | 25 |
-| Item model definitions (display-context switch) | 25 |
 | Blockstates | 10 |
 | Textures | 48 |
+| `overlay_1_21_4` overlay (loaded on 1.21.4+ only): 25 3D held models + 25 inventory 2D icon models + 25 item model definitions | 75 |
 | Metadata & icon | 2 (including `pack.png`) |
 
 ## Known Notes
@@ -76,7 +74,7 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 - Random rotations and shape variants in blockstates use vanilla `weight`, with no extra prerequisites.
 - This is a flower-only supplement and contains no normal/specular maps, so it does not interfere with PBR texture workflows.
 - ITRP is still in early development; behavior may vary by device and mod setup. This pack only provides model and texture compatibility and does not include the shader itself.
-- Held item icons switch by display context: on Minecraft 1.21.4+, item model definitions (`assets/minecraft/items/`) show the vanilla 2D icon in the inventory, hotbar, and containers while hand, dropped item, item frame, and head use the 3D model; 1.21–1.21.3 lack this mechanism, so the inventory still shows the 3D model there.
+- **3D held items only work on 1.21.4+**: separating vanilla 2D icons from 3D held models relies on item model definitions (`assets/minecraft/items/`) and the `display_context` selector added in 1.21.4. This pack keeps those 75 files in the `overlay_1_21_4/` overlay, which loads only on pack format 46+ (Minecraft 1.21.4 and newer): inventory, hotbar, and containers keep vanilla 2D icons while hand, dropped item, item frames, and head use the 3D model. On 1.21–1.21.3 the overlay is not loaded, so icons and held items both stay vanilla 2D — inventory icons never turn 3D. World-space 3D flowers work on every version.
 
 ## License
 
