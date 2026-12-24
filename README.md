@@ -19,8 +19,8 @@ A **3D flowers & grass resource pack for Minecraft Java Edition** that replaces 
 
 - **Zero extra rendering cost**: only replaces vanilla block/item models — no new blocks, entities, particles, or post-processing, and no additional render passes.
 - **Vanilla cutout rendering**: no `render_type` override; uses the vanilla plant cutout pipeline. 24 models explicitly disable ambient occlusion (`ambientocclusion: false`) to reduce computation further.
-- **Restrained geometry**: 73 models average ~19 cuboid elements / 61 faces, peaking at 58 elements — no high-poly sculpting or layered transparency.
-- **Small footprint**: 133 files, ~138 KB total. Fast to load, minimal VRAM usage, and no PBR normal/specular/parallax maps to slow down high-resolution texture setups.
+- **Restrained geometry**: 82 models average ~18 cuboid elements / 60 faces, peaking at 58 elements — no high-poly sculpting or layered transparency.
+- **Small footprint**: 142 files, ~148 KB total. Fast to load, minimal VRAM usage, and no PBR normal/specular/parallax maps to slow down high-resolution texture setups.
 - **Target hardware**: integrated-Graphics laptops, low-end desktops, and setups with no shaders or entry-level shaders.
 
 ## ITRP Shader Compatibility
@@ -43,9 +43,10 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 ## Features
 
 - **3D flowers**: Dandelion, Poppy, Orchid, Allium, Azure Bluet, four Tulip variants, Oxeye Daisy, Cornflower, Lily of the Valley, Wither Rose, Torchflower, Pitcher Plant, plus two-block-tall Sunflower, Lilac, Rose Bush, and Peony, along with their potted variants.
+- **3D held items**: Dandelion, Poppy, Orchid, Allium, Azure Bluet, the four Tulip variants (Red, Orange, White, Pink), Oxeye Daisy, Cornflower, Lily of the Valley, and Torchflower — 13 flowers in total — render as 3D models when held, in the hotbar, and in item frames.
 - **3D grass**: Short Grass, Tall Grass, Dead Grass, and Dead Bush, with multiple random shape variants so large areas do not look repetitive.
 - **Pure resource pack**: only the `minecraft` namespace; no OptiFine, Continuity, EMF/ETF, or Mod dependency. Layers cleanly on top of a base texture pack.
-- **Lightweight**: 133 files, ~138 KB.
+- **Lightweight**: 142 files, ~148 KB.
 
 ## Installation
 
@@ -62,7 +63,7 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 | Type | Count |
 |---|---|
 | 3D block models | 69 |
-| Item models (3D held tulips) | 4 |
+| Item models (3D held flowers) | 13 |
 | Blockstates | 10 |
 | Textures | 48 |
 | Metadata & icon | 2 (including `pack.png`) |
