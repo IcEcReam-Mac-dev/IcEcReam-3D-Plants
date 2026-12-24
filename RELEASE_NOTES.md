@@ -5,7 +5,7 @@ A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focus
 ## Contents
 
 - **3D flowers**: Dandelion, Poppy, Orchid, Allium, Azure Bluet, four Tulip variants, Oxeye Daisy, Cornflower, Lily of the Valley, Wither Rose, Torchflower, Pitcher Plant, plus two-block-tall Sunflower, Lilac, Rose Bush, and Peony, along with their potted variants.
-- **3D held items (1.21.4+ only)**: 25 flowers and plants — Dandelion, Poppy, Orchid, Allium, Azure Bluet, the four Tulip variants (Red, Orange, White, Pink), Oxeye Daisy, Cornflower, Lily of the Valley, Torchflower, Wither Rose, Dead Bush, Cactus Flower, Short Grass, Tall Grass, Short Dry Grass, Tall Dry Grass, Sunflower, Lilac, Rose Bush, Peony, and Pitcher Plant — render as 3D models in hand, as dropped items, in item frames, and on the head on 1.21.4+, while inventory/hotbar/container icons stay vanilla 2D sprites. They live in the `overlay_1_21_4/` overlay, which is only loaded on pack format 46+; on 1.21–1.21.3 it is ignored, so icons and held items both stay vanilla 2D instead of turning the inventory 3D.
+- **3D held items**: 25 flowers and plants — Dandelion, Poppy, Orchid, Allium, Azure Bluet, the four Tulip variants (Red, Orange, White, Pink), Oxeye Daisy, Cornflower, Lily of the Valley, Torchflower, Wither Rose, Dead Bush, Cactus Flower, Short Grass, Tall Grass, Short Dry Grass, Tall Dry Grass, Sunflower, Lilac, Rose Bush, Peony, and Pitcher Plant — render as 3D models in hand, as dropped items, in item frames, and on the head on every supported version. On 1.21.4+, inventory/hotbar/container icons stay vanilla 2D sprites (via the `overlay_1_21_4/` overlay: 25 item model definitions + 25 2D icon models, pack format 46+ only); on 1.21–1.21.3 the overlay is ignored, so the inventory and hotbar show the 3D model itself with a front-on `gui` transform scaled and centred to read like an icon.
 - **3D grass**: Short Grass, Tall Grass, Dead Grass, and Dead Bush, with multiple random shape variants.
 - **Pure resource pack**: only the `minecraft` namespace; no mod prerequisites, no OptiFine, Continuity, EMF/ETF dependency. Does not alter sugar cane, pumpkins, crops, terrain, or building blocks, and does not globally override `dirt`, `podzol_top`, `flower_pot`, or `light_gray_terracotta`.
 
@@ -22,6 +22,6 @@ A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focus
 
 ## Verification & License
 
-- 69 block models + 10 blockstates + 48 textures + `pack.mcmeta` + `pack.png` in the base pack (129 files) plus `overlay_1_21_4/` with 25 3D held models + 25 inventory 2D models + 25 item model definitions (75 files) = 204 files; all parent, texture, and blockstate model references are valid, with no orphan files.
+- 69 block models + 25 3D held item models + 10 blockstates + 48 textures + `pack.mcmeta` + `pack.png` in the base pack (154 files) plus `overlay_1_21_4/` with 25 item model definitions + 25 inventory 2D icon models (50 files) = 204 files; all parent, texture, and blockstate model references are valid, with no orphan files.
 - Icon uses the vanilla snow block texture with a vanilla poppy overlaid; vanilla textures are copyright Mojang Studios.
 - Licensed under **CC BY-NC 4.0** (non-commercial use, share, and adapt; keep the license and third-party copyright notice). See [LICENSE.md](LICENSE.md).
