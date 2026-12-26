@@ -1,6 +1,6 @@
 # 3D Plants — Release Notes (v1.1.0)
 
-A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focused strictly on flowers and grass. Designed as a low-end-friendly supplement that layers over PBR base packs and works with ITRP shaders. See [README.md](README.md) and [LICENSE.md](LICENSE.md).
+A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focused strictly on flowers and grass. Designed as a low-end-friendly supplement that layers over PBR base packs and works with ITRP shaders. See [README.md](README.md) and [LICENSE](LICENSE).
 
 ## Contents
 
@@ -24,4 +24,4 @@ A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focus
 
 - 69 block models + 25 3D held item models + 10 blockstates + 48 textures + `pack.mcmeta` + `pack.png` in the base pack (154 files) plus `overlay_1_21_4/` with 25 item model definitions + 25 inventory 2D icon models (50 files) = 204 files; all parent, texture, and blockstate model references are valid, with no orphan files.
 - Icon uses the vanilla snow block texture with a vanilla poppy overlaid; vanilla textures are copyright Mojang Studios.
-- Licensed under **CC BY-NC 4.0** (non-commercial use, share, and adapt; keep the license and third-party copyright notice). See [LICENSE.md](LICENSE.md).
+- Licensed under **CC BY-NC 4.0** (non-commercial use, share, and adapt; keep the license and third-party copyright notice). See [LICENSE](LICENSE).
