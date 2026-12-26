@@ -2,7 +2,7 @@
 
 A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focused strictly on flowers and grass. Designed as a low-end-friendly supplement that layers over PBR base packs and was tested with iterationRP (ITRP) shaders. See [README.md](README.md) and [LICENSE](LICENSE).
 
-> Unofficial note: this pack is not affiliated with or endorsed by the iterationRP / iterationT author, and contains no shader files. The v1.1.0 asset published before the compliance cleanup lacks bundled `LICENSE` / `CREDITS.md`; rebuild it with `scripts/pack_release.py` before reposting.
+> Unofficial note: this pack is not affiliated with or endorsed by the iterationRP / iterationT author, and contains no shader files. The v1.1.0 asset was rebuilt on 2026-12-26 with bundled `LICENSE`, `LICENSE-SUMMARY.md` and `CREDITS.md`; earlier downloads of the old asset lacked them. Rebuild with `scripts/pack_release.py` before any future repost.
 
 ## Contents
 

@@ -60,5 +60,6 @@ When you share or adapt the pack, keep or include:
 ## What a compliance-packaged release zip contains
 
 Releases built with `scripts/pack_release.py` contain the resource pack files plus `LICENSE`,
-`LICENSE-SUMMARY.md` and `CREDITS.md` at the zip root. The v1.1.0 release asset published before
-this cleanup does not contain those files: rebuild it with the script before reposting.
+`LICENSE-SUMMARY.md` and `CREDITS.md` at the zip root. The v1.1.0 release asset and the copy at
+the repository root were rebuilt with this script on 2026-12-26; earlier downloads of the old
+asset did not include those files. Rebuild with the script before any further repost.
