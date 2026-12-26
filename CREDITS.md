@@ -57,9 +57,7 @@ When you share or adapt the pack, keep or include:
   iterationRP; Minecraft visuals belong to Mojang Studios and the shader rendering belongs to
   its author. They are shown for documentation only.
 
-## What a compliance-packaged release zip contains
+## What a release zip contains
 
 Releases built with `scripts/pack_release.py` contain the resource pack files plus `LICENSE`,
-`LICENSE-SUMMARY.md` and `CREDITS.md` at the zip root. The v1.1.0 release asset and the copy at
-the repository root were rebuilt with this script on 2026-12-26; earlier downloads of the old
-asset did not include those files. Rebuild with the script before any further repost.
+`LICENSE-SUMMARY.md` and `CREDITS.md` at the zip root.

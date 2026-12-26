@@ -109,7 +109,7 @@ Copyright (c) 2026 IcEcReam-Mac-dev。本项目采用 **知识共享 署名-非�
 
 - **允许**：非商业性地使用、分享和修改本包，包括用于免费整合包和免费服务器；须署名 **IcEcReam-Mac-dev**、保留本许可声明与第三方声明、附上许可链接，并说明是否作过修改。
 - **未经作者另行书面许可不允许**：商业使用、付费分发、付费整合包或付费服务器包、以本包进行广告或赞助变现，以及任何付费墙式分发本包或其衍生作品。
-- **打包**：使用 `scripts/pack_release.py` 生成的发布 zip 会在包内包含 `LICENSE`、`LICENSE-SUMMARY.md` 与 `CREDITS.md`，并把 `pack.mcmeta` 里旧的“ITRP Shader Compatible”措辞改为实际测试说明。此前发布的 `v1.1.0` 资产早于本打包规范，重新发布前请用脚本重建。
+- **打包**：使用 `scripts/pack_release.py` 生成的发布 zip 会在包内包含 `LICENSE`、`LICENSE-SUMMARY.md` 与 `CREDITS.md`，并将 `pack.mcmeta` 描述设为中性的兼容性说明。
 
 ### 第三方版权
 

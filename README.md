@@ -109,7 +109,7 @@ Copyright (c) 2026 IcEcReam-Mac-dev. Licensed under **Creative Commons Attributi
 
 - **Allowed**: non-commercial use, sharing, and adaptation, including in free modpacks and on free servers, provided you credit **IcEcReam-Mac-dev**, keep this license notice and third-party notices, link to the license, and indicate whether you changed the pack.
 - **Not allowed without separate written permission**: commercial use, paid distribution, paid modpacks or server packages, advertising/sponsorship monetization, or any paywalled distribution of this pack or its derivatives.
-- **Packaging**: releases built with `scripts/pack_release.py` include `LICENSE`, `LICENSE-SUMMARY.md` and `CREDITS.md` inside the zip and replace the old "ITRP Shader Compatible" wording in `pack.mcmeta`. The previously published `v1.1.0` asset predates this packaging and should be rebuilt before reposting.
+- **Packaging**: releases built with `scripts/pack_release.py` include `LICENSE`, `LICENSE-SUMMARY.md` and `CREDITS.md` inside the zip and set the `pack.mcmeta` description to the neutral compatibility note.
 
 ### Third-Party Copyright
 
