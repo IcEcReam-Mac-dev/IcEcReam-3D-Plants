@@ -10,10 +10,10 @@ A **3D flowers & grass resource pack for Minecraft Java Edition** that replaces 
 
 | | |
 |---|---|
-| ![3D tulip, vanilla rendering](docs/screenshots/1-tulip.jpg) | ![3D flowers in a garden, vanilla rendering](docs/screenshots/2-garden.jpg) |
-| ![Potted plant with a shader pack](docs/screenshots/3-potted-plant.jpg) | ![Flower field with a shader pack](docs/screenshots/4-flower-field.jpg) |
+| ![3D tulip under ITRP](docs/screenshots/1-tulip.jpg) | ![3D flowers in a garden under ITRP](docs/screenshots/2-garden.jpg) |
+| ![Potted plant under ITRP](docs/screenshots/3-potted-plant.jpg) | ![Flower field under ITRP](docs/screenshots/4-flower-field.jpg) |
 
-Minecraft 1.21.1. Top row: vanilla rendering. Bottom row: with a shader pack.
+Minecraft 1.21.1, all four captured with the iterationRP (ITRP) shader pack.
 
 ## Compatibility
 
