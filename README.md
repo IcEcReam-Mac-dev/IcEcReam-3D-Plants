@@ -1,5 +1,7 @@
 # 3D Plants
 
+**English** | [简体中文](README.zh-CN.md)
+
 A **3D flowers & grass resource pack for Minecraft Java Edition** that replaces vanilla flat cross-shaped flowers and grass with lightweight 3D models, adding depth without costing performance.
 
 **Lightweight, low-end friendly, and compatible with ITRP shaders**: pure model and texture replacement — no new blocks or entities, no Mod dependency, no normal/specular/parallax maps. It runs smoothly on integrated graphics and low-end machines, and works with ITRP (iterationRP) shaders via Iris/Oculus 1.7+ so 3D flowers cast natural shadows without conflicting with PBR resource packs.
