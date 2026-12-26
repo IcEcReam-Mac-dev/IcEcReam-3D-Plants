@@ -6,6 +6,15 @@ A **3D flowers & grass resource pack for Minecraft Java Edition** that replaces 
 
 **Focused on flowers, designed to complement a base pack**: made to layer over full PBR resource packs such as **Lingwu Concept (零雾构想)** or **Jiangyuan Scenery (江原绘景)** — it adds 3D flowers only and does not overwrite their designs for sugar cane, pumpkins, and other blocks.
 
+## Screenshots
+
+| | |
+|---|---|
+| ![3D tulip, vanilla rendering](docs/screenshots/1-tulip.jpg) | ![3D flowers in a garden, vanilla rendering](docs/screenshots/2-garden.jpg) |
+| ![Potted plant with a shader pack](docs/screenshots/3-potted-plant.jpg) | ![Flower field with a shader pack](docs/screenshots/4-flower-field.jpg) |
+
+Minecraft 1.21.1. Top row: vanilla rendering. Bottom row: with a shader pack.
+
 ## Compatibility
 
 | Item | Details |
