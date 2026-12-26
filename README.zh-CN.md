@@ -8,6 +8,8 @@
 
 **只做花，为搭配基底包而设计**：可叠加在 **零雾构想**、**江原绘景** 这类完整 PBR 资源包之上——只增加 3D 花，不会覆盖它们对甘蔗、南瓜等方块的设计。
 
+> **非官方兼容性说明**：iterationRP / ITRP 与 iterationT 是原作者以保留所有权利方式分发（或由其作者另行授权）的光影包。本资源包与该作者**无关联、未获赞助或背书**；“兼容 / 已测试”仅指在 Iris/Oculus 1.7+ 下使用 iterationRP 0.8.31 的测试结果，不构成对其他版本的认证或保证。
+
 ## 截图
 
 | | |
@@ -80,7 +82,7 @@ Minecraft 1.21.1，全部在 iterationRP（ITRP）光影下截取。
    - HMCL / PCL2：启动器设置中配置的游戏目录内的 `resourcepacks`
 3. 进游戏，打开 **选项 → 资源包**，把本包移到右侧已启用列表。
 4. 搭配 **零雾构想** 或 **江原绘景** 等基底包时，把**本包放在基底包上方**，让 3D 花模型优先生效，同时其它方块保留基底包材质。
-5. 要用 ITRP 光影，另需安装 Iris/Oculus 1.7+，把 ITRP 放进 `shaderpacks`，并在 **选项 → 视频设置 → 光影包** 中启用；本包仍需放在基底包上方。
+5. 要用 ITRP 光影，另需安装 Iris/Oculus 1.7+，把 ITRP 放进 `shaderpacks`，并在 **选项 → 视频设置 → 光影包** 中启用；本包仍需放在基底包上方。iterationRP / iterationT 请从作者本人渠道获取，本仓库不再分发它们。
 
 ## 资源包内容
 
@@ -103,14 +105,16 @@ Minecraft 1.21.1，全部在 iterationRP（ITRP）光影下截取。
 
 ## 许可
 
-本项目采用 **知识共享 署名-非商业性使用 4.0 国际（CC BY-NC 4.0）** 许可——完整法律文本见 [LICENSE](LICENSE)，白话摘要见 [LICENSE-SUMMARY.md](LICENSE-SUMMARY.md)，官方许可说明见 [license deed](https://creativecommons.org/licenses/by-nc/4.0/deed.en)。
+Copyright (c) 2026 IcEcReam-Mac-dev。本项目采用 **知识共享 署名-非商业性使用 4.0 国际（CC BY-NC 4.0）** 许可——完整法律文本见 [LICENSE](LICENSE)，白话摘要见 [LICENSE-SUMMARY.md](LICENSE-SUMMARY.md)，署名要求与第三方说明见 [CREDITS.md](CREDITS.md)，官方许可说明见 [license deed](https://creativecommons.org/licenses/by-nc/4.0/deed.en)。
 
-- **允许**：非商业性地使用、分享和修改本包，包括用于整合包和服务器。
-- **不允许**：商业使用、付费分发，或对本包及其衍生作品进行变现。
-- **必须**：再分发或改编时保留本许可声明与第三方版权声明。
+- **允许**：非商业性地使用、分享和修改本包，包括用于免费整合包和免费服务器；须署名 **IcEcReam-Mac-dev**、保留本许可声明与第三方声明、附上许可链接，并说明是否作过修改。
+- **未经作者另行书面许可不允许**：商业使用、付费分发、付费整合包或付费服务器包、以本包进行广告或赞助变现，以及任何付费墙式分发本包或其衍生作品。
+- **打包**：使用 `scripts/pack_release.py` 生成的发布 zip 会在包内包含 `LICENSE`、`LICENSE-SUMMARY.md` 与 `CREDITS.md`，并把 `pack.mcmeta` 里旧的“ITRP Shader Compatible”措辞改为实际测试说明。此前发布的 `v1.1.0` 资产早于本打包规范，重新发布前请用脚本重建。
 
 ### 第三方版权
 
-- 图标（原版虞美人）与引用的原版贴图版权归 **Mojang Studios** 所有；本包不对任何 Mojang 资产重新授权。
+- 图标（原版虞美人叠加原版雪块纹理）与引用的原版贴图版权归 **Mojang Studios** 所有；本包不对任何 Mojang 资产重新授权，也不得将其单独提取再分发。
+- 模型与 `3dp_*` 贴图由本包使用 Blockbench 制作。第三方商标与光影包名称归各自权利人所有，详见 [CREDITS.md](CREDITS.md)。
+- `docs/screenshots/` 下的截图是本包在 Minecraft 与 iterationRP 下的游戏画面，仅供说明。
 
-本包按"现状"提供，不附带任何形式的担保。
+本包按“现状”提供，不附带任何形式的担保。

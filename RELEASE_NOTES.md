@@ -1,6 +1,8 @@
 # 3D Plants — Release Notes (v1.1.0)
 
-A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focused strictly on flowers and grass. Designed as a low-end-friendly supplement that layers over PBR base packs and works with ITRP shaders. See [README.md](README.md) and [LICENSE](LICENSE).
+A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focused strictly on flowers and grass. Designed as a low-end-friendly supplement that layers over PBR base packs and was tested with iterationRP (ITRP) shaders. See [README.md](README.md) and [LICENSE](LICENSE).
+
+> Unofficial note: this pack is not affiliated with or endorsed by the iterationRP / iterationT author, and contains no shader files. The v1.1.0 asset published before the compliance cleanup lacks bundled `LICENSE` / `CREDITS.md`; rebuild it with `scripts/pack_release.py` before reposting.
 
 ## Contents
 
@@ -23,5 +25,6 @@ A lightweight 3D flowers & grass resource pack for Minecraft Java Edition, focus
 ## Verification & License
 
 - 69 block models + 25 3D held item models + 10 blockstates + 48 textures + `pack.mcmeta` + `pack.png` in the base pack (154 files) plus `overlay_1_21_4/` with 25 item model definitions + 25 inventory 2D icon models (50 files) = 204 files; all parent, texture, and blockstate model references are valid, with no orphan files.
-- Icon uses the vanilla snow block texture with a vanilla poppy overlaid; vanilla textures are copyright Mojang Studios.
-- Licensed under **CC BY-NC 4.0** (non-commercial use, share, and adapt; keep the license and third-party copyright notice). See [LICENSE](LICENSE).
+- Icon uses the vanilla snow block texture with a vanilla poppy overlaid; vanilla textures are copyright Mojang Studios and are not relicensed by this pack.
+- Copyright (c) 2026 IcEcReam-Mac-dev. Licensed under **CC BY-NC 4.0** (non-commercial use, share, and adapt; keep the license, attribution, third-party notice, and indicate changes). See [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md).
+- Packaged release zips built with `scripts/pack_release.py` include `LICENSE`, `LICENSE-SUMMARY.md`, and `CREDITS.md` at the zip root; `pack.mcmeta` uses "tested with iterationRP 0.8.31 (unofficial)" instead of an "ITRP Shader Compatible" claim.

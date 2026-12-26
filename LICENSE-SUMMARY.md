@@ -10,13 +10,13 @@ The official text is authoritative:
 
 ## Summary of Rights and Obligations
 
-**Allowed:**
-- Share: copy and distribute this resource pack (including inclusion in modpacks and server distribution).
+**Allowed (non-commercial only):**
+- Share: copy and distribute this resource pack, including in free modpacks and free server setups.
 - Adapt: modify models and textures and create derivative works.
-- Both are permitted for non-commercial purposes.
+- Both require attribution: name **IcEcReam-Mac-dev** / **3D Plants**, link to the license and source repository, keep this notice, and state whether changes were made. See [CREDITS.md](CREDITS.md).
 
 **Restrictions:**
-- **Non-commercial use only**: you may not use this pack or derivative works for commercial purposes, including paid sales, paid distribution, paid modpacks, advertising, or sponsorship monetization.
+- **Non-commercial use only**: you may not use this pack or derivative works for commercial purposes, including paid sales, paid distribution, paid modpacks or server packages, paywalled access, advertising, or sponsorship monetization. Ask the author for separate permission before any commercial use.
 - **Attribution**: when using, sharing, or adapting, credit the source, include a link to the license, and indicate whether changes were made.
 
 **Other:**

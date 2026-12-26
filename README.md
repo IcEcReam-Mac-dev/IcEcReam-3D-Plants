@@ -8,6 +8,8 @@ A **3D flowers & grass resource pack for Minecraft Java Edition** that replaces 
 
 **Focused on flowers, designed to complement a base pack**: made to layer over full PBR resource packs such as **Lingwu Concept (零雾构想)** or **Jiangyuan Scenery (江原绘景)** — it adds 3D flowers only and does not overwrite their designs for sugar cane, pumpkins, and other blocks.
 
+> **Unofficial compatibility note**: iterationRP / ITRP and iterationT are shader packs by their own author, distributed on an all-rights-reserved basis. This resource pack is **not affiliated with, sponsored by, or endorsed by** that author. "Compatible" or "tested" statements refer only to testing with iterationRP 0.8.31 under Iris/Oculus 1.7+ and are not a certification or guarantee for other versions.
+
 ## Screenshots
 
 | | |
@@ -80,7 +82,7 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
    - HMCL / PCL2: `resourcepacks` inside the game directory configured in the launcher settings
 3. In game, go to **Options → Resource Packs** and move this pack to the enabled (right-hand) list.
 4. When using a base pack such as **Lingwu Concept (零雾构想)** or **Jiangyuan Scenery (江原绘景)**, move **this pack above the base pack** in the right-hand list so the 3D flower models take priority while all other blocks keep the base pack's materials.
-5. For ITRP shaders, also install Iris/Oculus 1.7+, put ITRP in `shaderpacks`, and enable it under **Options → Video Settings → Shader Packs**; keep this pack above the base pack.
+5. For ITRP shaders, also install Iris/Oculus 1.7+, put ITRP in `shaderpacks`, and enable it under **Options → Video Settings → Shader Packs**; keep this pack above the base pack. Obtain iterationRP/iterationT from its author's own channels; this repository does not redistribute them.
 
 ## Pack Contents
 
@@ -103,14 +105,16 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 
 ## License
 
-This project is licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** — see [LICENSE](LICENSE) for the full legal code, [LICENSE-SUMMARY.md](LICENSE-SUMMARY.md) for a plain-language summary, and the [official license deed](https://creativecommons.org/licenses/by-nc/4.0/deed.en).
+Copyright (c) 2026 IcEcReam-Mac-dev. Licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** — see [LICENSE](LICENSE) for the full legal code, [LICENSE-SUMMARY.md](LICENSE-SUMMARY.md) for a plain-language summary, [CREDITS.md](CREDITS.md) for attribution requirements and third-party notes, and the [official license deed](https://creativecommons.org/licenses/by-nc/4.0/deed.en).
 
-- **Allowed**: use, share, and modify the pack non-commercially, including in modpacks and on servers.
-- **Not allowed**: commercial use, paid distribution, or monetization of this pack or its derivatives.
-- **Required**: keep this license notice and the third-party copyright notice when redistributing or adapting.
+- **Allowed**: non-commercial use, sharing, and adaptation, including in free modpacks and on free servers, provided you credit **IcEcReam-Mac-dev**, keep this license notice and third-party notices, link to the license, and indicate whether you changed the pack.
+- **Not allowed without separate written permission**: commercial use, paid distribution, paid modpacks or server packages, advertising/sponsorship monetization, or any paywalled distribution of this pack or its derivatives.
+- **Packaging**: releases built with `scripts/pack_release.py` include `LICENSE`, `LICENSE-SUMMARY.md` and `CREDITS.md` inside the zip and replace the old "ITRP Shader Compatible" wording in `pack.mcmeta`. The previously published `v1.1.0` asset predates this packaging and should be rebuilt before reposting.
 
 ### Third-Party Copyright
 
-- The icon (vanilla poppy) and referenced vanilla textures are copyright **Mojang Studios**; this pack does not relicense any Mojang assets.
+- The icon (vanilla poppy with a vanilla snow block background) and referenced vanilla textures are copyright **Mojang Studios**; this pack does not relicense any Mojang assets and they may not be extracted for separate reuse.
+- Models and `3dp_*` textures were authored for this pack in Blockbench. Third-party trademarks and shader pack names remain the property of their respective owners; see [CREDITS.md](CREDITS.md).
+- Screenshots under `docs/screenshots/` show this pack in Minecraft with iterationRP and are documentation only.
 
 Provided "as is", without warranty of any kind.
