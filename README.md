@@ -95,7 +95,7 @@ This pack is deliberately a **3D flower supplement** for use alongside a complet
 
 ## License
 
-This project is licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** — see [LICENSE.md](LICENSE.md) and the [official license deed](https://creativecommons.org/licenses/by-nc/4.0/deed.en).
+This project is licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** — see [LICENSE](LICENSE) for the full legal code, [LICENSE-SUMMARY.md](LICENSE-SUMMARY.md) for a plain-language summary, and the [official license deed](https://creativecommons.org/licenses/by-nc/4.0/deed.en).
 
 - **Allowed**: use, share, and modify the pack non-commercially, including in modpacks and on servers.
 - **Not allowed**: commercial use, paid distribution, or monetization of this pack or its derivatives.
